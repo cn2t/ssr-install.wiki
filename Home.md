@@ -23,7 +23,6 @@ Shadowsocks-libev 版：/etc/shadowsocks-libev/config.json
 
 使用方法
 使用root用户登录，运行以下命令：
-
 wget --no-check-certificate -O shadowsocks-all.sh https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-all.sh
 chmod +x shadowsocks-all.sh
 ./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log

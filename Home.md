@@ -15,17 +15,15 @@ Shadowsocks-libev 版：
 /etc/init.d/shadowsocks-libev start | stop | restart | status
 
 各版本默认配置文件
-Shadowsocks-Python 版：
-/etc/shadowsocks-python/config.json
-ShadowsocksR 版：
-/etc/shadowsocks-r/config.json
-Shadowsocks-Go 版：
-/etc/shadowsocks-go/config.json
-Shadowsocks-libev 版：
-/etc/shadowsocks-libev/config.json
+
+Shadowsocks-Python 版：/etc/shadowsocks-python/config.json
+ShadowsocksR 版：/etc/shadowsocks-r/config.json
+Shadowsocks-Go 版：/etc/shadowsocks-go/config.json
+Shadowsocks-libev 版：/etc/shadowsocks-libev/config.json
 
 使用方法
 使用root用户登录，运行以下命令：
+
 wget --no-check-certificate -O shadowsocks-all.sh https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-all.sh
 chmod +x shadowsocks-all.sh
 ./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log

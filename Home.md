@@ -34,6 +34,12 @@ Shadowsocks-libev 版：/etc/shadowsocks-libev/config.json
 
 `./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log`
 
+> wget --no-check-certificate -O shadowsocks-all.sh https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-all.sh
+
+chmod +x shadowsocks-all.sh
+
+./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log> 
+
 卸载方法
 
 若已安装多个版本，则卸载时也需多次运行（每次卸载一种）
